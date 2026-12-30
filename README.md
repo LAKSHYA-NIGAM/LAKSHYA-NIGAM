@@ -1,20 +1,20 @@
 <h1 align="center">Hey 👋 I'm Lakshya Nigam</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6E40C9&center=true&vCenter=true&width=650&lines=Software+Engineer+%26+Backend+Developer;Java+%26+Data+Structures+Enthusiast;Full-Stack+%26+Distributed+Systems+Builder;Hackathon+Finalist+%F0%9F%8F%86" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6E40C9&center=true&vCenter=true&width=650&lines=Software+Engineer+%26+Backend+Developer;Java+%26+Data+Structures+Enthusiast;Full-Stack+%26+Real-Time+Systems;Hackathon+Finalist+%F0%9F%8F%86" alt="Typing SVG" />
 </p>
 
 ---
 
 ### 🧑‍💻 About Me
 
-Hi, I'm **Lakshya Nigam**, a pre-final year **Computer Science Engineering student at SRM Institute of Science and Technology** passionate about **Backend Engineering**, **High-Throughput Distributed Systems**, and **AI-Driven Applications**.
+Hi, I'm **Lakshya Nigam**, a final-year **Computer Science Engineering student at SRM Institute of Science and Technology** interested in **backend engineering**, **real-time systems** and **game development**.
 
 - 💼 Former **Software Engineer Intern** at YugaYatra (OPC) Pvt. Ltd. (Jul–Sep 2025)
 - 🏆 Hackathon Finalist — **Top 12 out of 400+ teams** at Hackstacy 2.0 (**VerdaChain**)
-- 🧠 Solved **250+ DSA problems** on LeetCode with strong focus on Java, Trees, Graphs, and Dynamic Programming
-- ⚙️ Deep hands-on experience building production-ready architectures: **FastAPI**, **Express / Node.js**, **Spring Boot**, **Kafka**, and **PostgreSQL**
-- 🛡️ Dedicated to engineering rigor: test-driven development (200+ passing automated unit/integration tests across 25 public repositories), CI/CD pipelines, and clean architecture
+- 🧠 Solved **350+ problems** on LeetCode, mostly in Java: Trees, Graphs, and Dynamic Programming
+- ⚙️ Working with **Node.js / Express**, **Java / Spring Boot**, **FastAPI**, **React**, **MongoDB**, **PostgreSQL** and **Redis**
+- 🎮 Building a private **Unity 6 / C#** driving game set in Old Delhi: vehicle physics, missions and automated play tests
 
 ---
 
@@ -26,7 +26,6 @@ Hi, I'm **Lakshya Nigam**, a pre-final year **Computer Science Engineering stude
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
   <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white"/>
@@ -41,34 +40,31 @@ Hi, I'm **Lakshya Nigam**, a pre-final year **Computer Science Engineering stude
 
 ---
 
-### 🚀 Featured Engineering Projects
+### 🚀 Projects
 
-#### ⚡ Flagship Backend, Distributed Systems & Safety
+#### Backend and real-time
 
-| Project | Description | Stack & Architecture | CI Status |
+| Project | What it does | Built with | CI |
 |---|---|---|---|
-| 🧬 **[AlgoLabs](https://github.com/LAKSHYA-NIGAM/AlgoLabs)** | High-Performance Algorithm Simulator & Benchmark Suite featuring Java & TypeScript sorting/graph engines, automated validation, and performance telemetry. | TypeScript, Java, Jest, Canvas API | ![CI](https://github.com/LAKSHYA-NIGAM/AlgoLabs/actions/workflows/ci.yml/badge.svg) |
-| ⚡ **[CodeSync](https://github.com/LAKSHYA-NIGAM/CodeSync)** | Real-Time Collaborative Code Editor & Execution Engine with WebSocket synchronization, active room state management, and multi-user chat. | Node.js, Express, Socket.io, React | ![CI](https://github.com/LAKSHYA-NIGAM/CodeSync/actions/workflows/ci.yml/badge.svg) |
-| 🛡️ **[guardrails-api](https://github.com/LAKSHYA-NIGAM/guardrails-api)** | High-Performance AI Safety & Guardrails Proxy with real-time PII anonymization, content moderation, sliding-window rate limiting, and audit logging. | Node.js, Express, Jest, REST APIs | ![CI](https://github.com/LAKSHYA-NIGAM/guardrails-api/actions/workflows/ci.yml/badge.svg) |
-| 📬 **[xeno-crm](https://github.com/LAKSHYA-NIGAM/xeno-crm)** | Multi-Channel Customer Engagement & Audience Segmentation CRM supporting asynchronous batch communication, Celery queues, and delivery metrics. | Python, FastAPI, Celery, PostgreSQL | ![CI](https://github.com/LAKSHYA-NIGAM/xeno-crm/actions/workflows/ci.yml/badge.svg) |
-| 💳 **[transacshield](https://github.com/LAKSHYA-NIGAM/transacshield)** | Real-Time Transaction Monitoring & Fraud Prevention API with rule-based scoring engines, AML compliance checks, and suspicious activity detection. | Node.js, Express, Jest, Security Rules | ![CI](https://github.com/LAKSHYA-NIGAM/transacshield/actions/workflows/ci.yml/badge.svg) |
+| **[guardrails-api](https://github.com/LAKSHYA-NIGAM/guardrails-api)** | Limits what bots can do on a social platform: atomic comment caps, cooldowns, idempotent requests, rate limiting and batched notifications | Node.js, Express, Redis, MongoDB, React | ![CI](https://github.com/LAKSHYA-NIGAM/guardrails-api/actions/workflows/ci.yml/badge.svg) |
+| **[CodeSync](https://github.com/LAKSHYA-NIGAM/CodeSync)** | Shared code editor with rooms, live updates and chat over WebSockets | Node.js, Socket.IO, Redis, MongoDB, React | ![CI](https://github.com/LAKSHYA-NIGAM/CodeSync/actions/workflows/ci.yml/badge.svg) |
+| **[xeno-crm](https://github.com/LAKSHYA-NIGAM/xeno-crm)** | Customer segments and campaigns, with AI-suggested segments and delivery tracking through a [separate channel service](https://github.com/LAKSHYA-NIGAM/xeno-channel-service) | FastAPI, PostgreSQL, Next.js | ![CI](https://github.com/LAKSHYA-NIGAM/xeno-crm/actions/workflows/ci.yml/badge.svg) |
+| **[golf-charity-platform](https://github.com/LAKSHYA-NIGAM/golf-charity-platform)** | Subscriptions, prize draws and charity contributions, with Stripe billing | Node.js, Express, Supabase, React | ![CI](https://github.com/LAKSHYA-NIGAM/golf-charity-platform/actions/workflows/ci.yml/badge.svg) |
+| **[goalsync](https://github.com/LAKSHYA-NIGAM/goalsync)** | Goal setting, tracking and check-ins for teams | Node.js, Express, MongoDB, React | ![CI](https://github.com/LAKSHYA-NIGAM/goalsync/actions/workflows/ci.yml/badge.svg) |
 
-#### 🏢 Enterprise, Fintech & Cloud Platforms
+#### Data and learning tools
 
-| Project | Description | Stack & Architecture | CI Status |
+| Project | What it does | Built with | CI |
 |---|---|---|---|
-| 📈 **[CFO360](https://github.com/LAKSHYA-NIGAM/CFO360-Financial-Planning-Performance-Transformation-Intelligence-Platform)** | Enterprise Financial Planning & Performance Transformation Platform with real-time KPI metrics, ML variance forecasting, and executive dashboarding. | Flask, Python, React, PostgreSQL | ![CI](https://github.com/LAKSHYA-NIGAM/CFO360-Financial-Planning-Performance-Transformation-Intelligence-Platform/actions/workflows/ci.yml/badge.svg) |
-| 🌿 **[VerdaChain](https://github.com/LAKSHYA-NIGAM/VerdaChain)** | Decentralized Carbon Credit Risk Verification & IoT Energy Tracking Platform (Hackstacy 2.0 Finalist — Top 12 of 400+ teams). | Next.js, FastAPI, PostgreSQL, Drizzle | ![CI](https://github.com/LAKSHYA-NIGAM/VerdaChain/actions/workflows/ci.yml/badge.svg) |
-| 🏛️ **[forage-midas](https://github.com/LAKSHYA-NIGAM/forage-midas)** | High-Throughput Financial Transaction Processing Pipeline built for JPMorgan Chase & Co. Virtual Experience using Kafka stream ingestion and H2 JPA persistence. | Java 17, Spring Boot 3.2, Kafka, H2 | ![CI](https://github.com/LAKSHYA-NIGAM/forage-midas/actions/workflows/ci.yml/badge.svg) |
-| 🏦 **[wells-fargo-task-2](https://github.com/LAKSHYA-NIGAM/wells-fargo-task-2)** | Relational Investment Counselor Data Model Architecture built for Wells Fargo SWE Virtual Experience with JPA domain entities and BigDecimal currency precision. | Java 17, Spring Boot 3, Hibernate JPA | ![CI](https://github.com/LAKSHYA-NIGAM/wells-fargo-task-2/actions/workflows/ci.yml/badge.svg) |
+| **[IntlQ](https://github.com/LAKSHYA-NIGAM/IntlQ)** | Interview practice that scores answers by TF-IDF similarity and keyword coverage | Python, Flask, scikit-learn | ![CI](https://github.com/LAKSHYA-NIGAM/IntlQ/actions/workflows/ci.yml/badge.svg) |
+| **[AlgoLabs](https://github.com/LAKSHYA-NIGAM/AlgoLabs)** | Interactive lesson on Kruskal's algorithm and disjoint sets, with Java examples | React, Vite | ![CI](https://github.com/LAKSHYA-NIGAM/AlgoLabs/actions/workflows/ci.yml/badge.svg) |
+| **[CFO360](https://github.com/LAKSHYA-NIGAM/CFO360-Financial-Planning-Performance-Transformation-Intelligence-Platform)** | Financial planning dashboard: budget variance, profitability, working capital and forecast | Python, pandas, Flask, React | ![CI](https://github.com/LAKSHYA-NIGAM/CFO360-Financial-Planning-Performance-Transformation-Intelligence-Platform/actions/workflows/ci.yml/badge.svg) |
+| **[Journal Entry Audit](https://github.com/LAKSHYA-NIGAM/Journal-Entry-Audit-Analytics-Platform)** | Audit tests over generated ledger entries, including Benford's Law | Python, pandas, PostgreSQL | ![CI](https://github.com/LAKSHYA-NIGAM/Journal-Entry-Audit-Analytics-Platform/actions/workflows/ci.yml/badge.svg) |
+| **[MediBot-AI](https://github.com/LAKSHYA-NIGAM/MediBot-AI)** | Medical question answering over a reference book. Not medical advice | Python, Flask, LangChain, Gemini | ![CI](https://github.com/LAKSHYA-NIGAM/MediBot-AI/actions/workflows/ci.yml/badge.svg) |
 
-#### 🤖 AI, NLP & Healthcare Solutions
+#### Hackathon
 
-| Project | Description | Stack & Architecture | CI Status |
-|---|---|---|---|
-| 🎤 **[IntlQ](https://github.com/LAKSHYA-NIGAM/IntlQ)** | AI-Powered Technical Interview Simulator with dual NLP scoring engine (TF-IDF cosine similarity + keyword concept coverage) across 8 job roles. | Python, Flask, scikit-learn, NLTK | ![CI](https://github.com/LAKSHYA-NIGAM/IntlQ/actions/workflows/ci.yml/badge.svg) |
-| 🩺 **[MediBot-AI](https://github.com/LAKSHYA-NIGAM/MediBot-AI)** | Intelligent Medical Triage & Clinical Assistant with Gemini AI integration, emergency symptom escalation, and session history persistence. | Flask, Python, SQLite, Gemini API | ![CI](https://github.com/LAKSHYA-NIGAM/MediBot-AI/actions/workflows/ci.yml/badge.svg) |
-| 📄 **[Resume-Skill-Gap-Analysis](https://github.com/LAKSHYA-NIGAM/AI-Powered-Resume-For-Skill-Gap-Analysis)** | AI Resume Parser and Career Path Recommendation Engine computing cosine similarity between candidate CVs and target job descriptions. | Python, Flask, TF-IDF, NLTK | ![CI](https://github.com/LAKSHYA-NIGAM/AI-Powered-Resume-For-Skill-Gap-Analysis/actions/workflows/ci.yml/badge.svg) |
+**[VerdaChain](https://github.com/LAKSHYA-NIGAM/VerdaChain)**, Hackstacy 2.0 finalist: a carbon credit verification prototype that records results on the Sepolia test network. Its risk analysis is simulated. Next.js, FastAPI, PostgreSQL, Solidity.
 
 ---
 
@@ -76,10 +72,11 @@ Hi, I'm **Lakshya Nigam**, a pre-final year **Computer Science Engineering stude
 
 - 🥇 **Hackathon Finalist (Top 12 / 400+ teams)** — Hackstacy 2.0 (*VerdaChain*)
 - 🎮 **Global Game Jam 2025** — Designed & developed interactive 3D gameplay mechanics in a 48-hour global sprint
-- 💻 **250+ DSA Problems Solved** on LeetCode with strong focus on Java, binary trees, graphs, heaps, and dynamic programming
+- 💻 **350+ Problems Solved** on LeetCode, mostly in Java: binary trees, graphs, heaps, and dynamic programming
 - 🏢 **Software Engineer Intern** — YugaYatra (OPC) Pvt. Ltd. | Jul–Sep 2025
 - 🎓 **Python Development Training** — E&ICT Academy, IIT Kanpur | Aug–Oct 2024
-- 📜 **Certifications**: AWS Technical Essentials, AWS Cloud Practitioner, Google Generative AI, NPTEL Natural Language Processing
+- 📜 **Certifications**: NPTEL Natural Language Processing, IIT Kharagpur
+- 📚 **Training**: AWS Technical Essentials, AWS Cloud Practitioner Essentials, Introduction to Generative AI
 
 ---
 
