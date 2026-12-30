@@ -8,11 +8,11 @@
 
 ### 🧑‍💻 About Me
 
-Hi, I'm **Lakshya Nigam**, a pre-final year **Computer Science Engineering student at SRM Institute of Science and Technology** interested in **backend engineering**, **real-time systems** and **game development**.
+Hi, I'm **Lakshya Nigam**, a final-year **Computer Science Engineering student at SRM Institute of Science and Technology** interested in **backend engineering**, **real-time systems** and **game development**.
 
 - 💼 Former **Software Engineer Intern** at YugaYatra (OPC) Pvt. Ltd. (Jul–Sep 2025)
 - 🏆 Hackathon Finalist — **Top 12 out of 400+ teams** at Hackstacy 2.0 (**VerdaChain**)
-- 🧠 Solved **250+ DSA problems** on LeetCode with strong focus on Java, Trees, Graphs, and Dynamic Programming
+- 🧠 Solved **350+ problems** on LeetCode, mostly in Java: Trees, Graphs, and Dynamic Programming
 - ⚙️ Working with **Node.js / Express**, **Java / Spring Boot**, **FastAPI**, **React**, **MongoDB**, **PostgreSQL** and **Redis**
 - 🎮 Building a private **Unity 6 / C#** driving game set in Old Delhi: vehicle physics, missions and automated play tests
 
@@ -72,10 +72,11 @@ Hi, I'm **Lakshya Nigam**, a pre-final year **Computer Science Engineering stude
 
 - 🥇 **Hackathon Finalist (Top 12 / 400+ teams)** — Hackstacy 2.0 (*VerdaChain*)
 - 🎮 **Global Game Jam 2025** — Designed & developed interactive 3D gameplay mechanics in a 48-hour global sprint
-- 💻 **250+ DSA Problems Solved** on LeetCode with strong focus on Java, binary trees, graphs, heaps, and dynamic programming
+- 💻 **350+ Problems Solved** on LeetCode, mostly in Java: binary trees, graphs, heaps, and dynamic programming
 - 🏢 **Software Engineer Intern** — YugaYatra (OPC) Pvt. Ltd. | Jul–Sep 2025
 - 🎓 **Python Development Training** — E&ICT Academy, IIT Kanpur | Aug–Oct 2024
-- 📜 **Certifications**: AWS Technical Essentials, AWS Cloud Practitioner, Google Generative AI, NPTEL Natural Language Processing
+- 📜 **Certifications**: NPTEL Natural Language Processing, IIT Kharagpur
+- 📚 **Training**: AWS Technical Essentials, AWS Cloud Practitioner Essentials, Introduction to Generative AI
 
 ---
 
